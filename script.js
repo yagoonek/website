@@ -1,7 +1,5 @@
-const ua = navigator.userAgent;
-
-const match = ua.match(/\(PlayStation Vita[^)]*\)/i);
-
-if (match) {
-    alert("Hello there vita user!!!");
-}
+// wait... i dont need a script i think
+// the script is useless just like yagoonek
+// but wait im yagoonek
+// what?
+// ... 
