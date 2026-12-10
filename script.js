@@ -1,10 +1,11 @@
-document.getElementById("feeter").textContent = [
+const messages = [
   "Shout out to all my thai homies",
   "Also check chiko.cc",
   "AAAAAAAAAA",
   "i was too bored to update this s",
   "Have nice day",
   "eat your leaks migu"
-]
-  
-[Math.floor(Math.random()*6)]; // if you have more than 6 just put the number :PP
+];
+
+document.getElementById("feeter").textContent =
+  messages[Math.floor(Math.random() * messages.length)];
