@@ -230,6 +230,23 @@ footer .heart {
 .placeholder {
   font-weight: normal;
   font-style: italic;
+  
   opacity: 0.82;
   color: #d8d8e8;
+}
+
+.shutdown-banner {
+  background: #ffe66d;
+  color: #242424;
+  text-align: center;
+  padding: 12px 10px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  border-bottom: 1px solid #d6bd50;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.shutdown-banner span {
+  font-weight: bold;
 }
